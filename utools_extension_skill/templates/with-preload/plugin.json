@@ -1,0 +1,17 @@
+{
+  "$schema": "https://www.u-tools.cn/schema/plugin.json",
+  "name": "My Plugin",
+  "version": "0.0.1",
+  "description": "A uTools plugin with preload script",
+  "author": "Your Name",
+  "logo": "logo.png",
+  "main": "index.html",
+  "preload": "preload.js",
+  "features": [
+    {
+      "code": "main-feature",
+      "explain": "Main feature description",
+      "cmds": ["keyword"]
+    }
+  ]
+}

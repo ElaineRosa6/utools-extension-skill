@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.u-tools.cn/schema/plugin.json",
+  "name": "My Plugin",
+  "version": "0.0.1",
+  "description": "A simple uTools plugin",
+  "author": "Your Name",
+  "logo": "logo.png",
+  "main": "index.html",
+  "features": [
+    {
+      "code": "main-feature",
+      "explain": "Main feature description",
+      "cmds": ["keyword"]
+    }
+  ]
+}

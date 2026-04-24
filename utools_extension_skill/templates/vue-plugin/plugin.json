@@ -1,0 +1,17 @@
+{
+  "$schema": "https://www.u-tools.cn/schema/plugin.json",
+  "name": "Vue Plugin",
+  "version": "0.0.1",
+  "description": "A Vue 3 based uTools plugin",
+  "author": "Your Name",
+  "logo": "logo.png",
+  "main": "dist/index.html",
+  "preload": "preload.js",
+  "features": [
+    {
+      "code": "main-feature",
+      "explain": "Main feature description",
+      "cmds": ["vueplugin"]
+    }
+  ]
+}
